@@ -27,7 +27,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-8">
           {[
             ["Features", "#features"],
-            ["For Counselors", "#for-who"],
+            ["For Professionals", "#for-who"],
             ["Why Us", "#why"],
             ["Privacy", "#privacy"],
           ].map(([label, href]) => (
@@ -88,7 +88,7 @@ export default function Navbar() {
         <div className="md:hidden bg-[#F7F5F1] border-t border-neu px-6 py-4 flex flex-col gap-4">
           {[
             ["Features", "#features"],
-            ["For Counselors", "#for-who"],
+            ["For Professionals", "#for-who"],
             ["Why Us", "#why"],
             ["Privacy", "#privacy"],
           ].map(([label, href]) => (

@@ -4,7 +4,7 @@ import Image from "next/image";
 const nav = {
   Product: [
     { label: "AI Companion", href: "#features" },
-    { label: "Counselor Dashboard", href: "#for-who" },
+    { label: "Mental Health Professional Dashboard", href: "#for-who" },
     { label: "Analytics", href: "#features" },
     { label: "Crisis Escalation", href: "#features" },
     { label: "Tech Foundation", href: "#tech" },
@@ -20,7 +20,7 @@ const nav = {
     { label: "Privacy & Security", href: "#privacy" },
     { label: "Kenya DPA 2019", href: "#" },
     { label: "Documentation", href: "#" },
-    { label: "Student Guide", href: "#" },
+    { label: "User Guide", href: "#" },
   ],
   Contact: [
     { label: "Request Demo", href: "#cta" },
@@ -51,7 +51,7 @@ export default function Footer() {
               />
             </a>
             <p className="text-sm leading-relaxed mb-6" style={{ color: "#8A8278" }}>
-              24/7 mental wellbeing support for Kenyan university students. Built at JKUAT.
+              24/7 mental wellbeing support. Built at JKUAT.
             </p>
             <div className="flex gap-2">
               <span

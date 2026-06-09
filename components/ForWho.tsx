@@ -3,12 +3,12 @@ import { useEffect, useRef } from "react";
 
 const counselorFeats = [
   {
-    title: "Flagged student monitoring",
-    desc: "See at-risk students ranked by urgency before they reach out",
+    title: "Flagged person monitoring",
+    desc: "See at-risk people ranked by urgency before they reach out",
   },
   {
     title: "Conversation review",
-    desc: "Access session transcripts (with student consent) to prepare for handoffs",
+    desc: "Access session transcripts (with person consent) to prepare for handoffs",
   },
   {
     title: "Intervention scheduling",
@@ -50,7 +50,7 @@ export default function ForWho() {
           Built for everyone on campus
         </span>
         <h2 className="font-serif text-dk text-[clamp(1.8rem,2.8vw,2.6rem)] leading-tight mb-12 max-w-2xl">
-          Tools for students. Visibility for counselors. Insights for
+          Tools for people. Visibility for professionals. Insights for
           institutions.
         </h2>
 
@@ -58,14 +58,14 @@ export default function ForWho() {
           {/* Counselors */}
           <div className="bg-white rounded-3xl border border-neu p-7">
             <span className="inline-block bg-or-light text-or-dark text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-5">
-              For counselors
+              For professionals
             </span>
             <h3 className="font-serif text-dk text-xl mb-2">
-              Counselor dashboard
+              Mental Health Professional Dashboard
             </h3>
             <p className="text-muted text-sm leading-relaxed mb-6">
-              Give counselors tools, not extra work. The dashboard surfaces the
-              students who need them most, with full context — so every session
+              Give mental health professionals tools, not extra work. The dashboard surfaces the
+              people who need them most, with full context — so every session
               starts informed.
             </p>
             <div className="space-y-3">
@@ -89,7 +89,7 @@ export default function ForWho() {
               Institutional wellbeing insights
             </h3>
             <p className="text-muted text-sm leading-relaxed mb-6">
-              Administrators gain population-level visibility into student mental
+              Administrators gain population-level visibility into mental
               health trends — enabling smarter resource allocation and proactive
               policy-making.
             </p>

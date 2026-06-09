@@ -3,20 +3,20 @@ import { useEffect, useRef } from "react";
 
 const stats = [
   {
-    n: "1 in 3",
-    desc: "university students experience significant psychological distress during their studies",
+    n: "1 in 4",
+    desc: "Kenyans will experience a mental illness at some point in their lives",
   },
   {
-    n: "76%",
-    desc: "never seek professional mental health support due to stigma or access barriers",
+    n: "75%",
+    desc: "of Kenyans have no access to mental health services",
   },
   {
-    n: "2–3 wks",
-    desc: "average wait time for a counseling appointment at Kenyan universities",
+    n: "3–4 wks",
+    desc: "average wait time for a mental health appointment in Kenya",
   },
   {
-    n: "1 : 4000",
-    desc: "typical counselor-to-student ratio in Kenyan higher education institutions",
+    n: "1 : 500,000",
+    desc: "typical psychiatrist-to-population ratio in Kenya",
   },
 ];
 
@@ -42,23 +42,17 @@ export default function Problem() {
               The problem
             </span>
             <h2 className="font-serif text-dk text-[clamp(1.8rem,2.8vw,2.6rem)] leading-tight mb-6">
-              Students are struggling in silence
+              People are struggling in silence
             </h2>
             <div className="space-y-4 text-muted leading-relaxed">
               <p>
-                Many university students face anxiety, burnout, loneliness,
-                financial pressure, and academic stress daily. Yet most never
-                seek help — not because they don't need it, but because the
-                barriers are too high.
+                Millions of People live with anxiety, depression, burnout, loneliness, and financial stress every day. Yet most never seek help — not because they don't need it, but because the barriers are too high.
               </p>
               <p>
-                Traditional counseling services are overwhelmed and understaffed.
-                Students wait weeks for appointments while their struggles
-                compound. Early intervention is nearly impossible at scale.
+                Mental health services are overwhelmed and understaffed. People wait weeks for appointments while their struggles compound. Early intervention is nearly impossible at scale.
               </p>
               <p className="text-body font-medium">
-                Rafi changes that — by being available the moment a student
-                needs support, not a fortnight later.
+                Rafi changes that — by being available the moment a person needs support, not a fortnight later.
               </p>
             </div>
           </div>

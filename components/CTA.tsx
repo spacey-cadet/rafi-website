@@ -58,11 +58,11 @@ export default function CTA() {
             className="font-serif text-[clamp(2rem,3.5vw,3rem)] leading-tight mb-4"
             style={{ color: "#1A1714" }}
           >
-            Transform student wellbeing<br className="hidden md:block" /> at your institution
+            Transform wellbeing<br className="hidden md:block" /> across your community
           </h2>
           <p className="text-lg leading-relaxed max-w-xl mx-auto" style={{ color: "#7A7468" }}>
             Rafi helps universities move from reactive counseling to proactive,
-            always-on student support — starting with your next semester.
+            always-on people support — starting with your next semester.
           </p>
         </div>
 
@@ -111,7 +111,7 @@ export default function CTA() {
             <div className="flex flex-col gap-4" style={{ borderTop: "1px solid #E8E6E1", paddingTop: "1.5rem" }}>
               {[
                 "Free pilot for partner universities",
-                "Student data stays on-premise",
+                "User data stays on-premise",
                 "Live in under 2 weeks",
                 "Dedicated onboarding support",
               ].map((text) => (

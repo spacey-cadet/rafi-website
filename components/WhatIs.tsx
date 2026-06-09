@@ -44,8 +44,8 @@ export default function WhatIs() {
             <div className="space-y-4 text-muted leading-relaxed">
               <p>
                 Rafi is an AI-powered mental wellbeing platform designed
-                specifically for universities. Students receive immediate
-                emotional support any time of day, while counselors gain the
+                specifically for universities. People receive immediate
+                emotional support any time of day, while mental health professionals gain the
                 visibility they need to intervene before a crisis escalates.
               </p>
               <p>
@@ -70,7 +70,7 @@ export default function WhatIs() {
           {/* Right: insight card */}
           <div className="bg-white rounded-3xl border border-neu p-6 shadow-sm">
             <p className="text-xs font-bold uppercase tracking-widest text-muted mb-5">
-              Student wellbeing snapshot
+              Person wellbeing snapshot
             </p>
             <div className="space-y-3">
               {insights.map((row) => (

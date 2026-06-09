@@ -69,8 +69,8 @@ export default function Hero() {
             className="font-serif leading-[1.08] mb-5 text-[clamp(2.4rem,4vw,3.6rem)]"
             style={{ color: "#1A1714" }}
           >
-            24/7 Mental Health<br className="hidden md:block" /> Support for<br className="hidden md:block" />{" "}
-            <span style={{ color: "#D4845A" }}>University Students</span>
+            24/7 Mental Health<br className="hidden md:block" /> 
+            <span style={{ color: "#D4845A" }}>Support</span>
           </h1>
 
           <p className="text-lg leading-relaxed mb-8 max-w-[520px]" style={{ color: "#7A7468" }}>
@@ -181,10 +181,10 @@ export default function Hero() {
             </div>
             <div className="flex-1">
               <span className="block text-sm font-semibold" style={{ color: "#1A1714" }}>
-                Rafi Scholar
+                Rafi 
               </span>
               <span className="text-xs" style={{ color: "#A09890" }}>
-                Wellbeing Companion · JKUAT
+                Wellbeing Companion
               </span>
             </div>
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 chat-dot" />
@@ -253,7 +253,7 @@ export default function Hero() {
               onBlur={(e) => (e.target.style.borderColor = "#E0DDD8")}
             />
             <button
-              className="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 transition-all"
+              className="w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0 transition-all p-4"
               style={{ background: "linear-gradient(135deg, #D4845A 0%, #BC6840 100%)" }}
               onMouseOver={(e) => (e.currentTarget.style.opacity = "0.85")}
               onMouseOut={(e) => (e.currentTarget.style.opacity = "1")}

@@ -15,7 +15,7 @@ const differentiators = [
   {
     accent: "neutral",
     title: "Selects the right strategy",
-    desc: "A planning module chooses from evidence-based counseling strategies — CBT, motivational interviewing, psychoeducation — matched to each student's situation.",
+    desc: "A planning module chooses from evidence-based counseling strategies — CBT, motivational interviewing, psychoeducation — matched to each person's situation.",
   },
   {
     accent: "or",
@@ -36,9 +36,9 @@ const differentiators = [
 
 const bigStats = [
   { n: "94%", l: "Sessions resolved by AI without escalation" },
-  { n: "< 4 min", l: "Average counselor response on escalations" },
+  { n: "< 4 min", l: "Average mental health professional response on escalations" },
   { n: "12+", l: "Partner universities across Kenya" },
-  { n: "100%", l: "Crisis cases escalated to human counselors" },
+  { n: "100%", l: "Crisis cases escalated to human mental health professionals" },
 ];
 
 const accentMap: Record<string, { iconBg: string; iconColor: string; titleColor: string; cardBg: string; cardBorder: string }> = {

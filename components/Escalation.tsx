@@ -13,21 +13,21 @@ const tiers = [
     label: "Level 2 — Moderate risk",
     dotColor: "bg-or",
     labelCls: "bg-or-light text-or-dark",
-    title: "Counselor alerted",
-    desc: "Persistent distress, self-worth concerns, social isolation. AI flags the session and notifies the counselor dashboard. Warm handoff offered to the student.",
+    title: "Mental health professional alerted",
+    desc: "Persistent distress, self-worth concerns, social isolation. AI flags the session and notifies the mental health professional dashboard. Warm handoff offered to the person.",
   },
   {
     label: "Level 3 — Crisis",
     dotColor: "bg-red-400",
     labelCls: "bg-red-100 text-red-700",
-    title: "Immediate counselor connect",
-    desc: "Suicidal ideation or self-harm signals detected. Counselor is immediately paged. Emergency contacts and Befrienders Kenya hotline presented. Session fully transferred.",
+    title: "Immediate professional connect",
+    desc: "Suicidal ideation or self-harm signals detected. Mental health professional is immediately paged. Emergency contacts and Befrienders Kenya hotline presented. Session fully transferred.",
   },
 ];
 
 const quickStats = [
   { n: "94%", l: "Resolved by AI", c: "text-green-400" },
-  { n: "4 min", l: "Avg counselor response", c: "text-or" },
+  { n: "4 min", l: "Avg mental health professional response", c: "text-or" },
   { n: "100%", l: "Crisis cases escalated", c: "text-white" },
 ];
 
@@ -53,7 +53,7 @@ export default function Escalation() {
           Escalation when it matters most
         </h2>
         <p className="text-muted text-lg leading-relaxed mb-12 max-w-xl">
-          Rafi knows its limits. A smart triage system ensures no student in
+          Rafi knows its limits. A smart triage system ensures no person in
           crisis is left without human support.
         </p>
 
@@ -77,15 +77,15 @@ export default function Escalation() {
         <div className="rounded-3xl p-7 grid md:grid-cols-2 gap-8 items-center" style={{ background: "#1A1714" }}>
           <div>
             <span className="text-xs font-bold uppercase tracking-widest block mb-2" style={{ color: "#00A8BC" }}>
-              Counselor dashboard
+              Mental Health Professional Dashboard
             </span>
             <h3 className="font-serif text-white text-xl mb-3">
-              University counselors stay in control
+              Mental health professionals stay in control
             </h3>
             <p className="text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.7)" }}>
-              A real-time dashboard shows session risk levels across the student
+              A real-time dashboard shows session risk levels across the
               body, flagged cases, and complete conversation context — so
-              counselors can act fast with full information.
+              mental health professionals can act fast with full information.
             </p>
           </div>
           <div className="flex gap-4 flex-wrap">

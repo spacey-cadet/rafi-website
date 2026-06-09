@@ -49,7 +49,7 @@ export default function Features() {
           Core features
         </span>
         <h2 className="font-serif text-dk text-[clamp(1.8rem,2.8vw,2.6rem)] leading-tight mb-12 max-w-xl">
-          Everything a student needs. Everything a counselor wants.
+          Everything a person needs. Everything a mental health professional wants.
         </h2>
 
         <div ref={ref} className="fade-in grid md:grid-cols-2 gap-5">
@@ -59,7 +59,7 @@ export default function Features() {
               AI counseling companion
             </h3>
             <p className="text-muted text-sm leading-relaxed mb-4">
-              Students access supportive, judgment-free conversations anytime.
+              People access supportive, judgment-free conversations anytime.
               Responds with empathy grounded in evidence-based counseling
               frameworks.
             </p>
@@ -84,7 +84,7 @@ export default function Features() {
               Mood tracking &amp; wellbeing monitoring
             </h3>
             <p className="text-muted text-sm leading-relaxed mb-5">
-              Students log moods and visualize emotional trends over time —
+              People log moods and visualize emotional trends over time —
               building self-awareness and spotting patterns before they become
               problems.
             </p>
@@ -114,7 +114,7 @@ export default function Features() {
             </h3>
             <p className="text-muted text-sm leading-relaxed mb-4">
               Rafi continuously analyzes conversations for signs of distress
-              — catching struggling students early, before a crisis develops.
+              — catching struggling people early, before a crisis develops.
             </p>
             <ul className="space-y-2">
               {[
@@ -134,17 +134,17 @@ export default function Features() {
           {/* Card 4 — Escalation */}
           <div className="bg-neu-2 border border-neu rounded-3xl p-7 card-hover">
             <h3 className="font-serif text-dk text-xl mb-2">
-              Human counselor escalation
+              Human mental health professional escalation
             </h3>
             <p className="text-muted text-sm leading-relaxed mb-4">
               AI support never replaces professional care. When risk is detected,
-              the transition to a human counselor is smooth, warm, and immediate.
+              the transition to a human mental health professional is smooth, warm, and immediate.
             </p>
             <ul className="space-y-2">
               {[
                 "Three-tier escalation system",
-                "Counselor receives full session context",
-                "Student-consented handoff process",
+                "Mental health professional receives full session context",
+                "Person-consented handoff process",
                 "Crisis resources surfaced instantly",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2.5 text-sm text-muted border-b border-neu pb-2 last:border-0">
@@ -159,10 +159,10 @@ export default function Features() {
           <div className="md:col-span-2 bg-neu-2 border border-neu rounded-3xl p-7 grid md:grid-cols-2 gap-8 items-center card-hover">
             <div>
               <h3 className="font-serif text-dk text-xl mb-2">
-                Student reflection &amp; progress
+                Person reflection &amp; progress
               </h3>
               <p className="text-muted text-sm leading-relaxed mb-4">
-                Students can review past sessions, track their emotional growth
+                People can review past sessions, track their emotional growth
                 over time, and recognize recurring patterns — turning every
                 conversation into a step toward long-term wellbeing.
               </p>
